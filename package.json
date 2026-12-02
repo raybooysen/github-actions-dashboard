@@ -38,7 +38,7 @@
     "typescript": "^6",
     "vitest": "^5.1.1",
     "@remotion/cli": "^4.0.545",
-    "@remotion/renderer": "^4.0.545",
+    "@remotion/renderer": "^4.0.547",
     "remotion": "^4.0.545"
   }
 }
