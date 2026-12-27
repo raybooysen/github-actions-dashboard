@@ -37,8 +37,8 @@
     "tailwindcss": "^4",
     "typescript": "^6",
     "vitest": "^5.1.2",
-    "@remotion/cli": "^4.0.545",
-    "@remotion/renderer": "^4.0.545",
-    "remotion": "^4.0.545"
+    "@remotion/cli": "^4.0.551",
+    "@remotion/renderer": "^4.0.551",
+    "remotion": "^4.0.551"
   }
 }
