@@ -21,8 +21,6 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",
-    "@remotion/cli": "^4.0.545",
-    "@remotion/renderer": "^4.0.545",
     "@tailwindcss/postcss": "^4",
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",
@@ -36,9 +34,11 @@
     "eslint-config-next": "16.4.6",
     "jsdom": "^31.0.1",
     "msw": "^2.15.0",
-    "remotion": "^4.0.545",
     "tailwindcss": "^4",
     "typescript": "^6",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.1",
+    "@remotion/cli": "^4.0.545",
+    "@remotion/renderer": "^4.0.545",
+    "remotion": "^4.0.545"
   }
 }
