@@ -60,4 +60,30 @@ test.describe('Landing Page', () => {
       /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i,
     );
   });
+
+  test('plays the dashboard demo video', async ({ page }) => {
+    await page.goto('/');
+
+    const video = page.getByTestId('dashboard-preview').locator('video');
+    await expect(video).toBeVisible();
+    await expect
+      .poll(() => video.evaluate((el: HTMLVideoElement) => el.currentTime))
+      .toBeGreaterThan(0);
+  });
+
+  test('shows a still image instead of the video with reduced motion', async ({
+    page,
+  }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/');
+
+    const preview = page.getByTestId('dashboard-preview');
+    await expect(preview.locator('video')).toBeHidden();
+
+    const still = preview.locator('img');
+    await expect(still).toBeVisible();
+    await expect
+      .poll(() => still.evaluate((el: HTMLImageElement) => el.naturalWidth))
+      .toBe(1440);
+  });
 });
