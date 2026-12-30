@@ -4,6 +4,7 @@
 import { Suspense, useEffect } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useAuth } from '@/hooks/useAuth';
+import { DashboardPreview } from '@/components/DashboardPreview';
 
 const GitHubIcon = ({ className }: { className?: string }) => {
   return (
@@ -80,27 +81,6 @@ const FEATURES = [
   },
 ];
 
-
-
-const DashboardPreview = () => {
-  return (
-    <div
-      className="rounded-xl border border-edge bg-ink/[0.02] shadow-[0_20px_50px_-12px_rgba(24,24,27,0.15)] overflow-hidden select-none"
-      aria-hidden="true"
-    >
-      <video
-        autoPlay
-        muted
-        loop
-        playsInline
-        className="w-full h-auto block"
-      >
-        <source src="/dashboard-demo.webm" type="video/webm" />
-        <source src="/dashboard-demo.mp4" type="video/mp4" />
-      </video>
-    </div>
-  );
-}
 
 const LandingPageContent = () => {
   const { token, isLoading, login } = useAuth();

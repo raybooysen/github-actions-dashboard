@@ -108,6 +108,15 @@ Browser                          Next.js Server              GitHub
 | Testing | Vitest, React Testing Library, MSW 2, Playwright |
 | Fonts | Inter + JetBrains Mono |
 
+## Landing Page Demo Video
+
+The landing page animation is a [Remotion](https://www.remotion.dev/) composition in `remotion/`:
+
+```bash
+npm run video:studio   # preview and scrub through it
+npm run video:render   # re-render the video and poster into public/
+```
+
 ## Testing
 
 ```bash

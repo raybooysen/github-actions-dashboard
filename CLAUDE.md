@@ -17,6 +17,8 @@ npx vitest run src/components/StatusIndicator.test.tsx  # Single test file
 npx vitest run --coverage  # Coverage report
 npx playwright test  # E2E tests (requires dev server running)
 npx playwright test e2e/dashboard.spec.ts  # Single E2E suite
+npm run video:studio # Preview the landing-page demo video in Remotion Studio
+npm run video:render # Re-render the demo video and poster into public/
 ```
 
 Playwright requires browser install first: `npx playwright install chromium`
@@ -53,6 +55,10 @@ ETag caching (`src/lib/etag-cache.ts`) sends `If-None-Match` headers — 304 res
 - `src/hooks/` — `useAuth`, `useLatestRun`, `usePinnedRepos`, `useRepositories`, `useUser`, `useVisibility`
 - `src/lib/` — `github-client.ts` (fetch wrapper + ETag), `polling.ts` (interval logic), `github-types.ts`
 - `src/contexts/` — `RateLimitContext` (tracks X-RateLimit headers from every API response; exposes `useRateLimit`)
+
+### Landing-page demo video
+
+`remotion/` is the source for `public/dashboard-demo.{webm,mp4}` and `public/dashboard-demo-poster.webp`, shown by `DashboardPreview`. `timeline.ts` decides what each frame shows; `DashboardVideo.tsx` draws it. The rendered files are committed and not built in CI, so run `npm run video:render` after changing `remotion/` or noticeably changing the dashboard UI. Keep `remotion` and all `@remotion/*` packages on the same version.
 
 ### Testing
 

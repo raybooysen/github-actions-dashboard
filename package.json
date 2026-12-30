@@ -9,7 +9,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "video:studio": "remotion studio remotion/index.ts",
+    "video:render": "node remotion/render.mjs"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.108.11",
@@ -21,6 +23,10 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",
+    "@remotion/bundler": "^4.0.551",
+    "@remotion/cli": "^4.0.551",
+    "@remotion/google-fonts": "^4.0.551",
+    "@remotion/renderer": "^4.0.551",
     "@tailwindcss/postcss": "^4",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
@@ -34,11 +40,9 @@
     "eslint-config-next": "16.5.3",
     "jsdom": "^31.3.0",
     "msw": "^3.0.13",
+    "remotion": "^4.0.551",
     "tailwindcss": "^4",
     "typescript": "^6",
-    "vitest": "^5.1.2",
-    "@remotion/cli": "^4.0.551",
-    "@remotion/renderer": "^4.0.551",
-    "remotion": "^4.0.551"
+    "vitest": "^5.1.2"
   }
 }
